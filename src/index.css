@@ -1,0 +1,9 @@
+h1 {
+  color: black;
+  text-shadow: 5px 2px 3px blanchedalmond;
+  text-align: center;
+  border: 5px solid red;
+  border-radius: 10px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 100;
+}
